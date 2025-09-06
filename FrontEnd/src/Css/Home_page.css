@@ -1,0 +1,146 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full Page Layout */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 20px;
+  background: #f9fafb; /* light theme background */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #111827;
+  text-align: center;
+}
+
+/* Title */
+.home-title {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #1f2937; /* dark gray */
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+  max-width: 800px; /* big but centered */
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 22px;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Button Colors */
+.btn-blue {
+  background-color: #2563eb;
+  color: white;
+}
+.btn-blue:hover {
+  background-color: #1e40af;
+}
+
+.btn-green {
+  background-color: #16a34a;
+  color: white;
+}
+.btn-green:hover {
+  background-color: #166534;
+}
+
+.btn-purple {
+  background-color: #7c3aed;
+  color: white;
+}
+.btn-purple:hover {
+  background-color: #5b21b6;
+}
+
+.btn-donate {
+  background-color: #f59e0b;
+  padding: 14px 30px;
+  width: auto;
+  color: white;
+}
+.btn-donate:hover {
+  background-color: #d97706;
+}
+
+/* Donate Section */
+.donate-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 20px 24px;
+  border-radius: 14px;
+  margin-top: 30px;
+  box-shadow: 0px 5px 14px rgba(0, 0, 0, 0.08);
+}
+
+.donate-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #374151;
+}
+
+/* 🔥 Responsiveness */
+
+/* Medium screens */
+@media (max-width: 1024px) {
+  .home-title {
+    font-size: 3rem;
+  }
+  .btn {
+    font-size: 1.1rem;
+    padding: 18px;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .home-container {
+    padding: 20px;
+  }
+  .home-title {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+  }
+  .button-group {
+    gap: 20px;
+  }
+  .btn {
+    font-size: 1rem;
+    padding: 16px;
+  }
+  .donate-section {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  .btn-donate {
+    width: 100%;
+  }
+}
